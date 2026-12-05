@@ -1,0 +1,17 @@
+{
+  "name": "Sói Biển Kim Cương",
+  "short_name": "Sói Biển Kim Cương",
+  "description": "Ứng dụng dành cho hội viên Kim Cương Sói Biển",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#076543",
+  "theme_color": "#076543",
+  "lang": "vi",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
